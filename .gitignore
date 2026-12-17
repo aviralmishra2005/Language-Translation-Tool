@@ -1,12 +1,1 @@
-# Python virtual environment and caches
-.venv/
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Local environment overrides
-.env
-
-# Downloaded LibreTranslate / Argos Translate / MiniSBD models & runtime data
-data/
-db/
+# No project files intentionally excluded
