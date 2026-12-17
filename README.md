@@ -86,37 +86,17 @@ All dependencies live inside the project's `.venv` virtual environment without m
 
 ## Running the Application
 
-Because the translation server and Streamlit UI are separate components, start the server first (or launch both together).
+**Recommended: Run the following command from File Explorer.**
 
-### Option A: Launch Both Components with One Command
+Open the project folder in File Explorer, right-click inside the folder, select **Open in Terminal** (or open PowerShell in that folder), and execute:
 
 ```powershell
-.\scripts\start_all.ps1
+powershell.exe -NoExit -ExecutionPolicy Bypass -File "C:\Users\10cav\Downloads\language-translation-tool\scripts\start_all.ps1"
 ```
 
-This opens two separate PowerShell windows—one for the LibreTranslate server (`http://localhost:5000`) and one for the Streamlit UI (`http://localhost:8501`).
+This opens two separate PowerShell windows—one for the LibreTranslate server (`http://localhost:5000`) and one for the Streamlit UI (`http://localhost:8501`). Keep both windows open while using the application.
 
-### Option B: Start Each Component Manually in Separate Terminals
-
-**Terminal 1 — Start the LibreTranslate server:**
-```powershell
-.\scripts\start_server.ps1
-```
-Or directly:
-```powershell
-.\.venv\Scripts\python.exe run_translation_server.py
-```
-
-**Terminal 2 — Start the Streamlit application:**
-```powershell
-.\scripts\start_app.ps1
-```
-Or directly:
-```powershell
-.\.venv\Scripts\python.exe -m streamlit run app.py --server.port 8501
-```
-
-Open `http://localhost:8501` in your browser once both are running.
+Open `http://localhost:8501` in your browser.
 
 > **Note:** If you start the Streamlit app while the LibreTranslate server is stopped, the UI will display a clear error banner explaining that `http://localhost:5000` is unreachable and providing the startup command and a **Retry Connection** button.
 
